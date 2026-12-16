@@ -109,6 +109,8 @@ Page: https://www.ipfiltration.com/products.html#string-wound
 - https://www.ipfiltration.com/applications.html — where the strainer sits in the process
 - https://www.ipfiltration.com/why-ip-filtration.html — how the mechanism works, versus bag filters and manual strainers
 - https://www.ipfiltration.com/results.html — lab and field results
+- https://www.ipfiltration.com/blog — articles
+- https://www.ipfiltration.com/blog/swd-inlet-revenue-recovery — one SWD operator's reported results: recovered skim oil, chemical reduction, differential pressure trends, lab analysis
 - https://www.ipfiltration.com/about.html — company
 - https://www.ipfiltration.com/contact.html — quote and trial request form
 
@@ -122,4 +124,4 @@ Page: https://www.ipfiltration.com/products.html#string-wound
   appear with it on this site.
 - The fastest correct answer to "will this work on my water" is the 60-day trial.
 
-Last updated: 2026-08-28
+Last updated: 2026-12-16
